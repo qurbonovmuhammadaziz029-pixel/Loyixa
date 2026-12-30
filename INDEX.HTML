@@ -1,53 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Academy — amaliy dasturlash, Python va dizayn kurslari.">
+  <title>IT Academy — Kelajakni biz bilan boshlang</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
-    <a href="./INDEX.HTML">asosiy mazmunga o'tiosh</a>
-    <p><b>IT Academy </b>· HTML imtihoni uchun namuna</p>
-    <a href="./INDEX.HTML">Bosh Sahifa</a>
-    <a href="./kurslar.html">Kurslar</a>
-    <a href="./Ro'yhatdan o'tish.html">Ro'yhatdan o'tish</a>
-    <a href="./Aloqa.html">Aloqa</a>
-    <hr>
-   <h1>IT Academy</h1>
-   <h5>Kelajagingizni biz bilan boshlang!</h5>
-   <h3>O'quv markazi haqida</h3>
-   <p>IT Academy — dasturlash va raqamli dizaynni o'rganishga mo'ljallangan o'quv markazi. Mashg'ulotlar <b>amaliy loyihalar</b> asosida o'tadi. Frontend guruhida birinchi loyihangizni <b>HTML</b> bilan boshlaysiz.
+<body data-page="home">
+  <a class="skip-link" href="#main">Asosiy mazmunga o'tish</a>
+  <div class="topbar"></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="./INDEX.HTML" aria-label="IT Academy bosh sahifa">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>IT Academy<small>LEARN • BUILD • GROW</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Asosiy navigatsiya">
+        <a href="./INDEX.HTML" data-current="home">Bosh sahifa</a>
+        <a href="./kurslar.html" data-current="courses">Kurslar</a>
+        <a href="./Ro'yhatdan%20o'tish.html" data-current="register">Ro'yxatdan o'tish</a>
+        <a href="./Aloqa.html" data-current="contact">Aloqa</a>
+      </nav>
+    </div>
+  </header>
 
-<i>Frontend Development yo'nalishini tajribangiz bo'lmasa ham</i> tanlashingiz mumkin. <u>«Sinov darsi»</u> atamasi guruh va dars uslubi bilan tanishish uchun o'tiladigan <mark>bepul birinchi mashg'ulot</mark>ni anglatadi.
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Kelajagingizni boshlang</span>
+          <h1>Amaliy bilim, <span>yorqin kelajak.</span></h1>
+          <p class="hero-copy">IT Academy'da dasturlash va raqamli dizaynni noldan o'rganing. Kichik guruhlar, tajribali mentorlar va real loyihalar sizni kutmoqda.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./kurslar.html">Kurslarni ko'rish <span>→</span></a>
+            <a class="btn btn-secondary" href="./Ro'yhatdan%20o'tish.html">Bepul sinov darsi</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="Talabalar kod ustida ishlamoqda">
+          <div class="hero-dots"></div>
+          <img class="hero-photo" src="./assets/hero.svg" alt="Talabalar birga loyihada ishlamoqda">
+          <div class="stat-card"><strong>500+</strong><span>yakunlangan loyiha</span></div>
+        </div>
+      </div>
+    </section>
 
-Markaz shiori —<q> Har bir katta loyiha birinchi kichik qadamdan boshlanadi.</q></p>
-<img src="./emg/computer-class (1).jpg" alt="">
-<p>Mashg'ulotda topshiriqlar kompyuterda bajariladi.</p>
-<h1>Bizning 5 ta afzalligimiz</h1>
-<ul>
-     <li>Har mavzu bo'yicha amaliy mashqlar</li>
-     <li>Kichik guruhlarda o'qish</li>
-     <li>Mentordan loyiha bo'yicha fikr olish</li>
-     <li>Onlayn va oflayn guruhlarni tanlash</li>
-     <li>Portfolio uchun yakuniy loyiha</li>
-</ul>
-<img src="./emg/coding-together.jpg" alt="">
-<p>Koddagi xatolarni birga ko'rib chiqish.</p>
-<h1>O'qishni boshlashning 4 bosqichi</h1>
-<ol>
-    <li><a href="./kurslar.html">Kurslarni ko'rib chiqing</a>va yo'nalishni tanlang.</li>
-    <li><a href="./Ro'yhatdan o'tish.html">Ro'yxatdan o'tish formasini oching.</a></li>
-    <li>O'zingizga mos ta'lim shakli va dars vaqtini belgilang.</li>
-    <li>Sinov darsida qatnashing.</li>
-    <h1>Qaysi kurs sizga mos?</h1>
-    <p><a href="./kurslar.html">Kurs muddatlari, narxlari va dars vaqtlarini solishtiring.</a></p>
-</ol>
-<h1>Namuna haqida</h1>
-<p>Bu HTML yakuniy imtihoni uchun tayyorlangan o'quv loyihasi. Kurs narxlari va aloqa ma'lumotlari shartli.</p>
-<hr>
-<p>© 2026 IT Academy · Namuna muallifi — IT Academy o'quv loyihasi</p>
-<a href="./Aloqa.html">Aloqa ma'lumotlari</a>
-<br>
-<a href="./INDEX.HTML">Sahifa boshiga qaytish</a>   
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="eyebrow">Nega biz</span>
+          <h2 id="why-title">Sizning muvaffaqiyatingiz — bizning maqsadimiz</h2>
+          <p>Har bir dars amaliy topshiriqlar, shaxsiy mentorlik va portfolio uchun real loyihalar bilan boyitilgan.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card"><div class="feature-icon">⌘</div><h3>Amaliy mashqlar</h3><p>Har mavzu bo'yicha real vazifalar va loyihalar ustida ishlaysiz.</p></article>
+          <article class="feature-card"><div class="feature-icon">♟</div><h3>Kichik guruhlar</h3><p>Mentordan tez va shaxsiy fikr-mulohaza olasiz.</p></article>
+          <article class="feature-card"><div class="feature-icon">◫</div><h3>Portfolio loyihasi</h3><p>Bitiruvdan oldin ishga qo'yishingiz mumkin bo'lgan loyiha yaratish.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="./assets/about.svg" alt="O'qituvchi o'quvchilarga dars berishi">
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">O'quv markazi haqida</span>
+          <h2>Birga o'rganamiz, birga yaratuvamiz</h2>
+          <p>IT Academy — dasturlash, veb texnologiyalar va raqamli dizayn yo'nalishlarida amaliy ta'lim beruvchi o'quv markazi.</p>
+          <ul class="benefits">
+            <li>Tajribali mentorlar</li>
+            <li>Oflayn va onlayn</li>
+            <li>Qulay jadval</li>
+            <li>Yakuniy loyiha</li>
+          </ul>
+          <a class="btn btn-primary" href="./Aloqa.html">Biz bilan bog'lanish</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="eyebrow">Mashhur yo'nalishlar</span>
+          <h2>Sizga mos kursni tanlang</h2>
+        </div>
+        <div class="course-list">
+          <article class="course-card"><div class="course-top"></div><div class="course-body"><span class="course-tag">Eng mashhur</span><h3>Frontend Development</h3><p>HTML, CSS va JavaScript asoslarini o'rganing.</p><div class="course-meta"><span>4 oy</span><span>Du, Chor, Ju — 17:00</span></div><div class="course-price"><strong>600 000</strong><small>so'm/oy</small></div></div></article>
+          <article class="course-card"><div class="course-top"></div><div class="course-body"><span class="course-tag">Yangi kurs</span><h3>Python Programming</h3><p>Dasturlash asoslari va avtomatlashtirishni o'rganing.</p><div class="course-meta"><span>5 oy</span><span>Se, Pay, Sha — 14:00</span></div><div class="course-price"><strong>700 000</strong><small>so'm/oy</small></div></div></article>
+          <article class="course-card"><div class="course-top"></div><div class="course-body"><span class="course-tag">Ijodiy kurs</span><h3>Graphic Design</h3><p>Figma va zamonaviy dizayn vositalarini egallang.</p><div class="course-meta"><span>3 oy</span><span>Chor, Ju — 09:00</span></div><div class="course-price"><strong>650 000</strong><small>so'm/oy</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="eyebrow">Qanday boshlash</span>
+          <h2>O'qishni boshlashning 4 bosqichi</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step"><div class="step-num">1</div><h3>Kursni tanlang</h3><p>Yo'nalish va jadvalni kurslar sahifasida ko'ring.</p></article>
+          <article class="step"><div class="step-num">2</div><h3>Ariza bering</h3><p>Formani to'ldirib, o'zingizga mos kursni belgilang.</p></article>
+          <article class="step"><div class="step-num">3</div><h3>Sinfni tanlang</h3><p>Oflayn yoki onlayn formatni va vaqtni tanlang.</p></article>
+          <article class="step"><div class="step-num">4</div><h3>Bepul sinov darsi</h3><p>Birinchi darsga kelib, o'quv uslubini sinab ko'ring.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div><h2>Birinchi bepul sinov darsiga yoziling</h2><p>O'rganish uslubini sinab ko'ring va o'zingizga mos kursni tanlang.</p></div>
+        <a class="btn" href="./Ro'yhatdan%20o'tish.html">Ariza qoldirish →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="./INDEX.HTML"><span class="brand-mark">&lt;/&gt;</span><span>IT Academy<small>LEARN • BUILD • GROW</small></span></a><p>Kelajak kasblarini bugun o'rganing.</p></div>
+        <div><h3>Sahifalar</h3><div class="footer-links"><a href="./INDEX.HTML">Bosh sahifa</a><a href="./kurslar.html">Kurslar</a><a href="./Ro'yhatdan%20o'tish.html">Ro'yxatdan o'tish</a></div></div>
+        <div><h3>Aloqa</h3><div class="footer-links"><a href="tel:+998333349393">+998 33 334 93 93</a><a href="mailto:it-academy@example.com">it-academy@example.com</a><a href="./Aloqa.html">Bo'ston tumani, Andijon</a></div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 IT Academy</span><span>HTML imtihoni uchun namuna loyiha</span></div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
 </body>
 </html>

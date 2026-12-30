@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs><linearGradient id="room" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dfe6f7"/><stop offset="1" stop-color="#faf7f1"/></linearGradient></defs>
+  <rect width="900" height="650" fill="url(#room)"/>
+  <rect x="60" y="70" width="780" height="510" rx="28" fill="#edf1f7"/>
+  <rect x="100" y="110" width="700" height="250" rx="12" fill="#202a43"/>
+  <rect x="125" y="135" width="650" height="200" rx="8" fill="#1a2440"/>
+  <g fill="#7189dc"><rect x="155" y="165" width="210" height="12" rx="6"/><rect x="155" y="195" width="300" height="12" rx="6"/><rect x="155" y="225" width="250" height="12" rx="6"/><rect x="155" y="255" width="330" height="12" rx="6"/></g>
+  <g fill="#ffad63"><rect x="520" y="165" width="12" height="100" rx="6"/><rect x="550" y="205" width="12" height="60" rx="6"/><rect x="580" y="185" width="12" height="80" rx="6"/></g>
+  <rect x="210" y="400" width="480" height="130" rx="18" fill="#c7cddb"/>
+  <rect x="260" y="420" width="380" height="95" rx="10" fill="#eef1f7"/>
+  <circle cx="190" cy="430" r="54" fill="#d49a72"/>
+  <path d="M132 420c5-76 115-78 116 6-41-20-77-22-116-6z" fill="#2e3650"/>
+  <path d="M100 595c10-118 45-160 90-160s82 42 92 160z" fill="#3154d8"/>
+  <circle cx="680" cy="430" r="54" fill="#9f6647"/>
+  <path d="M623 423c11-76 115-77 114 5-38-17-75-19-114-5z" fill="#48302a"/>
+  <path d="M590 595c10-118 45-160 90-160s82 42 92 160z" fill="#f4b56f"/>
+  <circle cx="435" cy="375" r="44" fill="#c78e67"/>
+  <path d="M390 370c7-64 91-62 91 3-27-14-57-16-91-3z" fill="#3a3041"/>
+  <path d="M350 595c9-112 39-165 85-165s77 53 86 165z" fill="#fff"/>
+</svg>

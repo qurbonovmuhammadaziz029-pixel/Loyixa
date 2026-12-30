@@ -1,95 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa — IT Academy</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
-    <a href="./Aloqa.html">asosiy mazmunga o'tiosh</a>
-    <p><b>IT Academy </b>· HTML imtihoni uchun namuna</p>
-    <a href="./INDEX.HTML">Bosh Sahifa</a>
-    <a href="./kurslar.html">Kurslar</a>
-    <a href="./Ro'yhatdan o'tish.html">Ro'yhatdan o'tish</a>
-    <a href="./Aloqa.html">Aloqa</a>
-    <hr>
-    <h1>Biz bilan bog'laning</h1>
-  <p>Quyidagi telefon, pochta va joylashuv o'quv loyihasi uchun namuna sifatida berilgan.</p>
-  <br>
-  <p>
-    <i>
-      Andijon viloyati, Bo'ston tumani. Telefon:
-      <a href="tel:+998 33 334 93 93">+998 33 334 93 93</a>
-      Elektron pochta:
-      <a href="mailto:it-academy@example.com">it-academy@example.com</a>
-    </i>
-  </p>
-  <br>  
-  <h2>Bo'ston tumani xaritasi</h2>
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193457.21037610076!2d71.51551208939159!3d40.74511014266459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38bb69ee34a9c8a7%3A0x6d0426fce2d55763!2z0KPQu9GD0LPQvdC-0YDRgdC60LjQuSDRgNCw0LnQvtC9LCDQkNC90LTQuNC20LDQvdGB0LrQsNGPINC-0LHQu9Cw0YHRgtGMLCDQo9C30LHQtdC60LjRgdGC0LDQvQ!5e0!3m2!1sru!2s!4v1797935634786!5m2!1sru!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><br>
-<a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193457.21037610076!2d71.51551208939159!3d40.74511014266459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38bb69ee34a9c8a7%3A0x6d0426fce2d55763!2z0KPQu9GD0LPQvdC-0YDRgdC60LjQuSDRgNCw0LnQvtC9LCDQkNC90LTQuNC20LDQvdGB0LrQsNGPINC-0LHQu9Cw0YHRgtGMLCDQo9C30LHQtdC60LjRgdGC0LDQvQ!5e0!3m2!1sru!2s!4v1797935634786!5m2!1sru!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">Google Maps'da ochish (yangi varaq)</a>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Asosiy mazmunga o'tish</a>
+  <div class="topbar"></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="./INDEX.HTML"><span class="brand-mark">&lt;/&gt;</span><span>IT Academy<small>LEARN • BUILD • GROW</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Asosiy navigatsiya">
+        <a href="./INDEX.HTML" data-current="home">Bosh sahifa</a>
+        <a href="./kurslar.html" data-current="courses">Kurslar</a>
+        <a href="./Ro'yhatdan%20o'tish.html" data-current="register">Ro'yxatdan o'tish</a>
+        <a href="./Aloqa.html" data-current="contact">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><span class="eyebrow">Aloqa</span><h1>Biz bilan bog'laning</h1><p>Savollaringiz bormi? Telefon, elektron pochta yoki bo'limimizga tashrif buyuring.</p></div></section>
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <aside class="contact-card">
+            <span class="eyebrow" style="color:#92a6ff">Bog'lanish</span>
+            <h2>Keling, gaplashamiz</h2>
+            <p>Kurslar, jadval va o'qishga yozilish haqida batafsil ma'lumot olishingiz mumkin.</p>
+            <div class="contact-list">
+              <div class="contact-item"><span>☎</span><div><small>Telefon</small><a href="tel:+998333349393">+998 33 334 93 93</a></div></div>
+              <div class="contact-item"><span>✉</span><div><small>Email</small><a href="mailto:it-academy@example.com">it-academy@example.com</a></div></div>
+              <div class="contact-item"><span>⌖</span><div><small>Manzil</small>Bo'ston tumani, Andijon viloyati</div></div>
+            </div>
+          </aside>
+          <div class="map">
+            <iframe title="Bo'ston tumani xaritasi" src="https://www.google.com/maps?q=Bo'ston%20tumani%20Andijon&output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
 
+        <div class="section-heading" style="margin-top:72px"><span class="eyebrow">Bizning darslar</span><h2>O'rganish jarayonidan lavhalar</h2></div>
+        <div class="media-grid">
+          <article class="media-card">
+            <iframe title="YouTube HTML darsi" src="https://www.youtube.com/embed/mJgBOIoGihA" allowfullscreen loading="lazy"></iframe>
+            <div class="media-card-body"><h3>HTML dan boshlang'ich dars</h3><p>Dave Gray va freeCodeCamp'dan ingliz tilidagi boshlang'ich dars.</p><a class="btn btn-secondary" href="https://www.youtube.com/watch?v=mJgBOIoGihA" target="_blank" rel="noopener noreferrer">YouTube'da ochish →</a></div>
+          </article>
+          <article class="media-card">
+            <div style="height:280px;display:grid;place-items:center;text-align:center;padding:32px;background:linear-gradient(135deg,#151f40,#3154d8)">
+              <div style="color:white"><div style="font-size:58px">IT</div><h3 style="color:white;margin:8px 0">Birgalikda yaratuvamiz</h3><p style="color:#dfe5ff;margin:0">Amaliy mashg'ulotlar va real loyihalar</p></div>
+            </div>
+            <div class="media-card-body"><h3>IT Academy haqida lavha</h3><p>Qisqa, ovozsiz lavhada kompyuterda ishlash va kodni birga ko'rib chiqish tasvirlangan.</p></div>
+          </article>
+        </div>
 
-  <h1>IT Academy haqida lavha</h1>
-  <p>Qisqa, ovozsiz lavhada kompyuterda ishlash va kodni birga ko'rib chiqish mashg'ulotlari tasvirlangan.</p>
-  <iframe
-    src="https://it-academy-html-imtihon.redplum8192.chatgpt.site/assets/media/it-academy-intro.mp4"
-    frameborder="0"
-    allowfullscreen>
-  </iframe><br>
-  <a href="https://it-academy-html-imtihon.redplum8192.chatgpt.site/assets/media/it-academy-intro.mp4" download="">
-    Lavhani yuklab olish (MP4).
-  </a>
-
-  <h2>Audio tanishtiruv</h2>
-  <iframe
-    src="https://it-academy-html-imtihon.redplum8192.chatgpt.site/assets/media/it-academy-intro.mp3"
-    frameborder="0">
-  </iframe><br>
-  <a href="it-academy-intro.mp3" download="">
-    Audioni yuklab olish (MP3).
-  </a>
-
-  <details>
-    <summary>Audio matnini o'qish</summary>
-    <p>
-      IT Akademiyaga xush kelibsiz. Bu yerda veb dasturlash, Python va grafik dizaynni amaliy mashqlar orqali o'rganasiz. Kurslar sahifasida jadval va narxlarni ko'ring. So'ng ro'yxatdan o'tish formulasida o'zingizga mos yo'nalishni tanlang.
-    </p>
-  </details>
-
-  <h1>YouTube'da HTML darsi</h1>
-  <p>Dave Gray va freeCodeCamp'dan boshlovchilar uchun ingliz tilidagi dars.</p>
-  <iframe
-    src="https://www.youtube.com/embed/mJgBOIoGihA"
-    frameborder="0"
-    allowfullscreen>
-  </iframe><br>
-  <a href="https://www.youtube.com/watch?v=mJgBOIoGihA" target="_blank" rel="noopener noreferrer" download="">
-    Darsni YouTube'da ochish (yangi varaq).
-  </a>
-
-  <h1>Google orqali qidirish</h1>
-  <form action="https://www.google.com/search" method="get" target="_blank">
-    <label for="qidir">Qidiruv so'rovi</label> <br>
-    <input type="text" name="q" id="qidir"  placeholder="Masalan, HTML jadval" required> <br>
-    <button type="submit">Google'da qidirish</button>
-    <ul>
-      <li>
-        <a href="https://www.youtube.com/@freecodecamp" target="_blank" rel="noopener noreferrer">
-          freeCodeCamp YouTube kanali (yangi varaq).
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/freeCodeCamp" target="_blank" rel="noopener noreferrer">
-          freeCodeCamp GitHub sahifasi (yangi varaq).
-        </a>
-      </li>
-    </ul>
-  </form>
-  <hr>
-  <p>© 2026 IT Academy · Namuna muallifi — IT Academy o'quv loyihasi</p>
-<a href="./Aloqa.html">Aloqa ma'lumotlari</a>
-<br>
-<a href="./INDEX.HTML">Sahifa boshiga qaytish</a>
+        <div class="offer" style="margin-top:32px">
+          <div><h3 style="margin-bottom:6px">Google orqali kurs mavzusini qidiring</h3><p style="margin:0;color:var(--muted)">Masalan: HTML jadval yoki JavaScript asoslari</p></div>
+          <form action="https://www.google.com/search" method="get" target="_blank" style="display:flex;gap:8px;width:min(100%,420px)">
+            <input type="text" name="q" placeholder="Qidiruv so'rovi" required>
+            <button class="btn btn-primary" type="submit">Qidirish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2026 IT Academy</span><a href="./INDEX.HTML">Bosh sahifaga qaytish</a></div></div></footer>
+  <script src="./script.js"></script>
 </body>
 </html>
